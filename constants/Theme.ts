@@ -1,0 +1,61 @@
+export const Theme = {
+  colors: {
+    background: '#F5F0E8',
+    surface: '#FFFAF3',
+    surfaceAlt: '#EDE4D6',
+    primary: '#8B6F4E',
+    secondary: '#C4956A',
+    accent: '#6B8F6B',
+    text: {
+      primary: '#3D2B1F',
+      secondary: '#8A7060',
+      muted: '#B5A090',
+      onPrimary: '#FFFAF3',
+    },
+    border: '#E8DDD0',
+    error: '#C0392B',
+    star: '#D4A017',
+    tabBar: '#FFFAF3',
+    tabBarActive: '#8B6F4E',
+    tabBarInactive: '#B5A090',
+    statusColors: {
+      want_to_read: '#C4956A',
+      reading: '#6B8F6B',
+      read: '#8B6F4E',
+      want_to_watch: '#C4956A',
+      watched: '#8B6F4E',
+    },
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+    xxl: 48,
+  },
+  radius: {
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 24,
+    full: 9999,
+  },
+  fontSize: {
+    xs: 12,
+    sm: 14,
+    md: 16,
+    lg: 18,
+    xl: 22,
+    xxl: 28,
+    xxxl: 36,
+  },
+} as const;
+
+export const STATUS_LABELS = {
+  want_to_read: 'Want to Read',
+  reading: 'Reading',
+  read: 'Read',
+  want_to_watch: 'Want to Watch',
+  watched: 'Watched',
+} as const;
